@@ -1,0 +1,10 @@
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+*.mat
+*.keras
+*.joblib
+*.zip
+COMP257_checkpoints/
+pca_cache/

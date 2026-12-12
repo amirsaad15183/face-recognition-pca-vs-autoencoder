@@ -1,0 +1,11 @@
+jupyterlab>=4
+ipykernel
+keras>=3
+torch>=2.2
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn>=1.4
+threadpoolctl
+joblib
